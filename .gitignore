@@ -1,0 +1,121 @@
+# Build artifacts
+**/bin/
+**/obj/
+**/out/
+**/publish/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.sln.docstates
+
+# VS Code
+.vscode/
+.vs/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# NuGet
+**/packages/
+*.nupkg
+*.snupkg
+!packages/repositories.config
+
+# Test results
+**/TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.coveragejson
+*.ncrunchsolution
+*.ncrunchproject
+*.dotCover
+
+# Logs
+**/logs/
+*.log
+*.logs
+
+# Temp files
+*.tmp
+*.temp
+*.cache
+*.pidb
+*.pidb.meta
+*.heapsnapshot
+
+# Crash dumps
+*.dmp
+*.mdmp
+
+# SQLite / databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment / config
+**/appsettings.Production.json
+**/appsettings.Staging.json
+**/secrets.json
+*.local.json
+.env
+.env.local
+
+# Publish profiles
+**/Properties/PublishProfiles/*.pubxml.user
+
+# Docker
+**/.dockerignore
+*.dockerignore
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.directory
+
+# Compiled output
+*.dll
+*.exe
+*.so
+*.dylib
+
+# NuGet package restore
+*.nuget.props
+*.nuget.targets
+*.nuget.dgspec.json
+*.nuget.g.props
+*.nuget.g.targets
+
+# Node.js (если есть фронтенд или инструменты)
+**/node_modules/
+package-lock.json
+yarn.lock
+
+# WebApp specific (ваш основной проект)
+WebApp/.vs/
+WebApp/bin/
+WebApp/obj/
+WebApp/out/
+WebApp/publish/
+
+# Application specific (ваши классы)
+serviceFactory/
+ServiceParsingPdf.cs
+MyPipe.cs
+PipeFileRepository.cs
+
+# Исключения для .gitignore (если нужно сохранить пустые папки)
+!**/bin/.keep
+!**/obj/.keep

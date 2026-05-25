@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../WebApi.Application/WebApi.Application.csproj" Id="d7f471f6-13f1-4896-8f66-6c82b9175566" />
+  <Project Path="../WebApi.Domain/WebApi.Domain.csproj" Id="23b4f3c3-57b4-4e07-b44e-4b6f3b1f4f37" />
+  <Project Path="WebApp.csproj" />
+</Solution>
