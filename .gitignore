@@ -110,11 +110,6 @@ WebApp/obj/
 WebApp/out/
 WebApp/publish/
 
-# Application specific (ваши классы)
-serviceFactory/
-ServiceParsingPdf.cs
-MyPipe.cs
-PipeFileRepository.cs
 
 # Исключения для .gitignore (если нужно сохранить пустые папки)
 !**/bin/.keep
